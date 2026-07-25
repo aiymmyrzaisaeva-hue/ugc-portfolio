@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Space_Grotesk, Inter } from "next/font/google";
 import "./globals.css";
+import { creator } from "@/data/content";
 
 const spaceGrotesk = Space_Grotesk({
   variable: "--font-heading",
@@ -14,9 +15,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Meet Alex — UGC Creator Portfolio",
+  title: `Meet ${creator.name} — UGC Creator Portfolio`,
   description:
-    "UGC creator portfolio — paid ad usage reels, services, and packages.",
+    "Bilingual (English + Russian) UGC creator portfolio — paid ad usage reels, services, and packages.",
 };
 
 export default function RootLayout({

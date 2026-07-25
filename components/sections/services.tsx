@@ -14,7 +14,7 @@ export function Services() {
       <p className="mt-2 text-sm text-foreground/60">{services.note}</p>
 
       <div className="mt-10 grid gap-6 md:grid-cols-2">
-        <div className="rounded-2xl bg-card p-6 ring-1 ring-border">
+        <div className="rounded-none bg-card p-6 ring-1 ring-border">
           <h3 className="font-heading text-lg font-semibold text-foreground">
             Core deliverables
           </h3>
@@ -33,7 +33,7 @@ export function Services() {
           </ul>
         </div>
 
-        <div className="rounded-2xl bg-card p-6 ring-1 ring-border">
+        <div className="rounded-none bg-card p-6 ring-1 ring-border">
           <h3 className="font-heading text-lg font-semibold text-foreground">Add-ons</h3>
           <ul className="mt-4 flex flex-col gap-3">
             {services.addOns.map((item) => (
@@ -60,7 +60,7 @@ export function Services() {
           {packages.map((pkg) => (
             <div
               key={pkg.id}
-              className="flex flex-col gap-4 rounded-2xl bg-foreground p-6 text-background"
+              className="flex flex-col gap-4 rounded-none bg-foreground p-6 text-background"
             >
               <span className="text-sm font-semibold uppercase tracking-wider text-primary">
                 {pkg.name}
@@ -77,8 +77,8 @@ export function Services() {
         <p className="mt-4 text-sm font-medium text-foreground/70">{packagesNote}</p>
       </div>
 
-      <div className="mt-10 flex items-center gap-4 rounded-2xl bg-muted/70 p-6 ring-1 ring-border">
-        <CameraIcon size={28} weight="duotone" className="shrink-0 text-primary" aria-hidden />
+      <div className="mt-10 flex items-center gap-4 rounded-none bg-muted/70 p-6 ring-1 ring-border">
+        <CameraIcon size={28} weight="duotone" className="shrink-0 text-accent" aria-hidden />
         <div>
           <h3 className="font-heading text-lg font-semibold text-foreground">
             {photography.heading}

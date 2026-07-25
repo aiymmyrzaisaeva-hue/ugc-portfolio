@@ -1,43 +1,48 @@
+"use client";
+
+import { useState } from "react";
+import Image from "next/image";
 import {
-  BookmarkSimpleIcon,
-  ChatCircleIcon,
   EnvelopeSimpleIcon,
-  HeartIcon,
   MapPinIcon,
   TrendUpIcon,
   UserCircleIcon,
 } from "@phosphor-icons/react/dist/ssr";
-import {
-  creator,
-  dashboardHighlight,
-  statPills,
-  viewsStat,
-} from "@/data/content";
-
-const STAT_ICONS = {
-  heart: HeartIcon,
-  chat: ChatCircleIcon,
-  bookmark: BookmarkSimpleIcon,
-} as const;
+import { creator, proofHighlight } from "@/data/content";
 
 export function Hero() {
+  const [photoFailed, setPhotoFailed] = useState(false);
+
   return (
     <section id="top" className="mx-auto w-full max-w-6xl px-6 pt-12 pb-20 sm:px-8 sm:pt-20">
       <div className="grid gap-12 lg:grid-cols-[minmax(0,380px)_1fr] lg:gap-16">
         <div className="flex flex-col gap-4">
-          <div className="relative aspect-[4/5] w-full overflow-hidden rounded-3xl bg-gradient-to-br from-primary via-secondary/70 to-accent/70">
-            <div className="flex h-full w-full items-center justify-center">
-              <UserCircleIcon
-                size={96}
-                weight="light"
-                className="text-background/90"
-                aria-hidden
+          <div className="relative aspect-[4/5] w-full overflow-hidden rounded-none bg-gradient-to-br from-primary via-secondary/70 to-accent/70">
+            {photoFailed ? (
+              <div className="flex h-full w-full items-center justify-center">
+                <UserCircleIcon
+                  size={96}
+                  weight="light"
+                  className="text-background/90"
+                  aria-hidden
+                />
+              </div>
+            ) : (
+              <Image
+                src={creator.photoUrl}
+                alt={creator.photoAlt}
+                fill
+                sizes="(min-width: 1024px) 380px, 100vw"
+                className="object-cover"
+                priority
+                onError={() => setPhotoFailed(true)}
               />
-            </div>
-            <span className="sr-only">{creator.photoAlt}</span>
-            <div className="absolute bottom-4 left-4 right-4 rounded-xl bg-background/85 px-3 py-2 text-center text-xs font-medium text-foreground/70 backdrop-blur">
-              Replace with your photo
-            </div>
+            )}
+            {photoFailed ? (
+              <div className="absolute bottom-4 left-4 right-4 rounded-none bg-background/85 px-3 py-2 text-center text-xs font-medium text-foreground/70 backdrop-blur">
+                Add photo at public{creator.photoUrl}
+              </div>
+            ) : null}
           </div>
           <p className="flex items-center justify-center gap-1.5 text-sm font-semibold text-foreground/80">
             <MapPinIcon size={16} weight="fill" className="text-accent" aria-hidden />
@@ -67,7 +72,7 @@ export function Hero() {
           <ul className="flex flex-col gap-2 text-lg text-foreground/80">
             {creator.bullets.map((bullet) => (
               <li key={bullet} className="flex items-start gap-2">
-                <span className="mt-3 size-1.5 shrink-0 rounded-full bg-primary" aria-hidden />
+                <span className="mt-3 size-1.5 shrink-0 rounded-none bg-primary" aria-hidden />
                 {bullet}
               </li>
             ))}
@@ -77,42 +82,17 @@ export function Hero() {
             {creator.pitch}
           </p>
 
-          <div className="flex flex-wrap items-center gap-3">
-            {statPills.map((stat) => {
-              const Icon = STAT_ICONS[stat.icon];
-              return (
-                <div
-                  key={stat.icon}
-                  className="flex items-center gap-1.5 rounded-full bg-card px-4 py-2 text-sm font-semibold text-foreground ring-1 ring-border"
-                >
-                  <Icon size={16} weight="fill" className="text-primary" aria-hidden />
-                  {stat.value}
-                </div>
-              );
-            })}
-          </div>
-
-          <div className="flex flex-col gap-3 sm:flex-row">
-            <div className="flex flex-1 items-center justify-between rounded-xl bg-card px-4 py-3 ring-1 ring-border">
-              <span className="text-sm font-semibold text-foreground/70">
-                {viewsStat.label}
-              </span>
-              <span className="font-heading text-lg font-semibold text-foreground">
-                {viewsStat.value}
-              </span>
-            </div>
-            <div className="flex flex-1 items-center gap-2 rounded-xl bg-foreground px-4 py-3 text-background">
-              <TrendUpIcon size={18} weight="bold" className="text-primary" aria-hidden />
-              <div className="flex flex-col">
-                <span className="text-sm font-semibold">{dashboardHighlight.label}</span>
-                <span className="text-xs text-background/70">{dashboardHighlight.detail}</span>
-              </div>
+          <div className="inline-flex w-fit items-center gap-2 rounded-none bg-foreground px-4 py-3 text-background">
+            <TrendUpIcon size={18} weight="bold" className="text-primary" aria-hidden />
+            <div className="flex flex-col">
+              <span className="text-sm font-semibold">{proofHighlight.label}</span>
+              <span className="text-xs text-background/70">{proofHighlight.detail}</span>
             </div>
           </div>
 
           <a
             href="#contact"
-            className="inline-flex w-fit items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-transform hover:-translate-y-0.5"
+            className="inline-flex w-fit items-center gap-2 rounded-none bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-transform hover:-translate-y-0.5"
           >
             <EnvelopeSimpleIcon size={18} weight="bold" aria-hidden />
             Let&apos;s work together
