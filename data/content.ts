@@ -58,16 +58,16 @@ export type Video = {
 export const videos: Video[] = [
   {
     id: "v1",
-    title: "Glissit — feature demo (EN/RU)",
-    tag: "SaaS",
+    title: "[Example: product demo]",
+    tag: "Product demo",
     durationLabel: "0:30",
     videoUrl: "/videos/video1.mp4",
     result: "2K likes · 40K views",
   },
   {
     id: "v2",
-    title: "Glissit — talking head (EN/RU)",
-    tag: "Talking head",
+    title: "[Example: product demo]",
+    tag: "Product demo",
     durationLabel: "0:22",
     videoUrl: "/videos/video2.mp4",
     result: "[add stats]",
@@ -91,7 +91,14 @@ export const videos: Video[] = [
     title: "[Example: talking head]",
     tag: "Talking head",
     durationLabel: "0:25",
-    videoUrl: "/videos/video5.mp4",
+    videoUrl: "/videos/video-glissit-1.mp4",
+  },
+  {
+    id: "v6",
+    title: "[Example: talking head]",
+    tag: "Talking head",
+    durationLabel: "0:25",
+    videoUrl: "/videos/video-glissit-2.mp4",
   },
 ];
 
