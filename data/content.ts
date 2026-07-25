@@ -7,7 +7,7 @@ export const creator = {
   location: "New York City, NY",
   email: "aiymmyrzaisaeva@gmail.com",
   photoAlt: "Portrait of Aiymmyrza Isaeva",
-  photoUrl: "/images/image1.png",
+  photoUrl: "/images/image2.png",
   bullets: [
     "Bilingual creator — English & Russian",
     "Based in New York City",
@@ -71,10 +71,10 @@ export const videos: Video[] = [
   },
   {
     id: "v3",
-    title: "Budgety",
+    title: "Bujeti",
     tag: "SaaS Product Demo",
     durationLabel: "0:20",
-    videoUrl: "/videos/video3.mp4",
+    videoUrl: "/videos/bujeti.mp4",
   },
   {
     id: "v4",
