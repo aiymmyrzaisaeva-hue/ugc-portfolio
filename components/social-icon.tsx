@@ -1,9 +1,15 @@
-import { InstagramLogoIcon, TiktokLogoIcon, XLogoIcon } from "@phosphor-icons/react/dist/ssr";
+import {
+  InstagramLogoIcon,
+  ThreadsLogoIcon,
+  TiktokLogoIcon,
+  XLogoIcon,
+} from "@phosphor-icons/react/dist/ssr";
 
 const ICONS = {
   tiktok: TiktokLogoIcon,
   instagram: InstagramLogoIcon,
   x: XLogoIcon,
+  threads: ThreadsLogoIcon,
 } as const;
 
 // Two-tone rule: the circle fill inverts to match the section it sits on
