@@ -1,59 +1,45 @@
-// All copy on the site lives here. Replace the placeholder values with your
-// own — the layout is built to handle longer or shorter content gracefully.
+// All copy on the site lives here. Most fields are filled in with real
+// content already — search for [bracketed] placeholders for what's left.
 
 export const creator = {
-  name: "Your Name",
+  name: "Aiymmyrza Isaeva",
   role: "UGC Creator",
-  location: "Los Angeles, CA",
-  email: "you@example.com",
-  photoAlt: "Portrait of Your Name",
+  location: "New York, NY",
+  email: "aiymmyrzaisaeva@gmail.com",
+  photoAlt: "Portrait of Aiymmyrza Isaeva",
+  // Drop the real headshot at public/images/image1.png — same filename, just replace it.
+  photoUrl: "/images/image1.png",
   bullets: [
-    "[Add a fun fact about you]",
-    "[Add a niche or interest, e.g. Fitness enthusiast]",
-    "[Add another interest]",
-    "[Languages you speak]",
+    "Bilingual creator — English & Russian",
+    "Based in New York City",
+    "Built a 30K-follower personal-brand audience from scratch",
+    "Helped a coaching client gain +5K followers in 5 weeks",
   ],
   pitch:
-    "You're not paying for videos alone, you're paying for a strategic creative partner focused on performance and results.",
+    "You're not paying for videos alone — you're paying for a creative partner who has built audiences from zero and knows what makes people stop scrolling.",
   socials: [
     { label: "TikTok", href: "#", icon: "tiktok" },
-    { label: "Instagram", href: "#", icon: "instagram" },
+    { label: "Instagram", href: "https://www.instagram.com/aiymmyrza_isaeva/", icon: "instagram" },
     { label: "X", href: "#", icon: "x" },
   ],
 } as const;
 
-export const statPills = [
-  { icon: "heart", value: "31.7K" },
-  { icon: "chat", value: "340" },
-  { icon: "bookmark", value: "697" },
-] as const;
-
-export const viewsStat = {
-  label: "Views",
-  value: "236,382",
-};
-
-export const dashboardHighlight = {
-  label: "Professional dashboard",
-  detail: "2.3M views in the last 30 days",
-};
-
-export const trustedBy = {
-  heading: "Trusted by 40+ brands",
-  brands: [
-    "Brand One",
-    "Brand Two",
-    "Brand Three",
-    "Brand Four",
-    "Brand Five",
-    "Brand Six",
-  ],
+// The one clean, honest proof chip shown in the hero — a single attributed
+// result, not a generic engagement stat.
+export const proofHighlight = {
+  label: "Glissit campaign",
+  detail: "2K likes · 40K views on one branded video",
 };
 
 export const analytics = {
-  handle: "@yourhandle",
-  followers: "23K+ community",
-  growthNote: "Grew community from 100 → 23K within 150 days",
+  eyebrow: "Campaign Spotlight",
+  brand: "Glissit",
+  headline: "One branded video, real results",
+  note: "Bilingual (English + Russian) UGC ad for Glissit, a language-learning SaaS.",
+  stats: [
+    { label: "Views", value: "40K" },
+    { label: "Likes", value: "2K" },
+  ],
 };
 
 export type Video = {
@@ -61,15 +47,52 @@ export type Video = {
   title: string;
   tag: string;
   durationLabel: string;
+  /** Public path to the video file, e.g. public/videos/video1.mp4 -> /videos/video1.mp4 */
+  videoUrl: string;
+  /** Only set for videos with confirmed, posted, real results. */
+  result?: string;
 };
 
-// Add or remove entries here — the grid reflows automatically.
+// Add or remove entries here — the grid reflows automatically. Drop each
+// video file at public/videos/videoN.mp4 (same filename referenced below).
 export const videos: Video[] = [
-  { id: "v1", title: "[Video title 1]", tag: "Strong hook", durationLabel: "0:15" },
-  { id: "v2", title: "[Video title 2]", tag: "Talking head", durationLabel: "0:22" },
-  { id: "v3", title: "[Video title 3]", tag: "Product demo", durationLabel: "0:30" },
-  { id: "v4", title: "[Video title 4]", tag: "SaaS", durationLabel: "0:18" },
-  { id: "v5", title: "[Video title 5]", tag: "Testimonial", durationLabel: "0:25" },
+  {
+    id: "v1",
+    title: "Glissit — feature demo (EN/RU)",
+    tag: "SaaS",
+    durationLabel: "0:30",
+    videoUrl: "/videos/video1.mp4",
+    result: "2K likes · 40K views",
+  },
+  {
+    id: "v2",
+    title: "Glissit — talking head (EN/RU)",
+    tag: "Talking head",
+    durationLabel: "0:22",
+    videoUrl: "/videos/video2.mp4",
+    result: "[add stats]",
+  },
+  {
+    id: "v3",
+    title: "[Example: product demo]",
+    tag: "Product demo",
+    durationLabel: "0:20",
+    videoUrl: "/videos/video3.mp4",
+  },
+  {
+    id: "v4",
+    title: "[Example: strong hook]",
+    tag: "Strong hook",
+    durationLabel: "0:15",
+    videoUrl: "/videos/video4.mp4",
+  },
+  {
+    id: "v5",
+    title: "[Example: talking head]",
+    tag: "Talking head",
+    durationLabel: "0:25",
+    videoUrl: "/videos/video5.mp4",
+  },
 ];
 
 export type Testimonial = {
@@ -108,6 +131,7 @@ export const services = {
   note: "*contact for rates and influencer collaborations",
   core: [
     "UGC video scripting, filming, and editing",
+    "Bilingual content creation (English + Russian)",
     "Concept and script",
     "UGC photos*",
     "Hook/CTA iterations*",

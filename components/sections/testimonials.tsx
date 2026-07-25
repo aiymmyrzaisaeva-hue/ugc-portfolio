@@ -11,9 +11,9 @@ export function Testimonials() {
           {testimonials.map((testimonial) => (
             <figure
               key={testimonial.id}
-              className="flex flex-col gap-4 rounded-2xl bg-card p-6 ring-1 ring-border"
+              className="flex flex-col gap-4 rounded-none bg-card p-6 ring-1 ring-border"
             >
-              <QuotesIcon size={28} weight="fill" className="text-primary" aria-hidden />
+              <QuotesIcon size={28} weight="fill" className="text-accent" aria-hidden />
               <blockquote className="flex-1 text-sm leading-relaxed text-foreground/80">
                 {testimonial.quote}
               </blockquote>

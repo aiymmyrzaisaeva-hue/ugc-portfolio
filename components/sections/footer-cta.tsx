@@ -12,7 +12,7 @@ export function FooterCta() {
         </h2>
         <a
           href={`mailto:${footer.email}`}
-          className="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-transform hover:-translate-y-0.5"
+          className="inline-flex items-center gap-2 rounded-none bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-transform hover:-translate-y-0.5"
         >
           <EnvelopeSimpleIcon size={18} weight="bold" aria-hidden />
           {footer.email}
@@ -24,6 +24,7 @@ export function FooterCta() {
               icon={social.icon}
               label={social.label}
               href={social.href}
+              tone="onDark"
             />
           ))}
         </div>
