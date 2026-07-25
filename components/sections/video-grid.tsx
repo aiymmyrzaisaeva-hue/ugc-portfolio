@@ -49,7 +49,7 @@ export function VideoGrid() {
   return (
     <section id="work" className="mx-auto w-full max-w-6xl px-6 py-16 sm:px-8">
       <SectionHeading eyebrow="Portfolio" title="Organic Examples" className="mb-10" />
-      <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 sm:gap-8">
+      <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
         {videos.map((video) => (
           <VideoCard key={video.id} video={video} />
         ))}

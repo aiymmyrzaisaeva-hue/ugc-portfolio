@@ -57,29 +57,29 @@ export type Video = {
 export const videos: Video[] = [
   {
     id: "v1",
-    title: "[Example: product demo]",
-    tag: "Product demo",
+    title: "Perplexity",
+    tag: "SaaS Product Demo",
     durationLabel: "0:30",
     videoUrl: "/videos/video1.mp4",
   },
   {
     id: "v2",
-    title: "[Example: product demo]",
-    tag: "Product demo",
+    title: "Tiimo",
+    tag: "SaaS Product demo",
     durationLabel: "0:22",
     videoUrl: "/videos/video2.mp4",
   },
   {
     id: "v3",
-    title: "[Example: product demo]",
-    tag: "Product demo",
+    title: "Budgety",
+    tag: "SaaS Product Demo",
     durationLabel: "0:20",
     videoUrl: "/videos/video3.mp4",
   },
   {
     id: "v4",
-    title: "[Example: strong hook]",
-    tag: "Strong hook",
+    title: "Wispr Flow",
+    tag: "SaaS Product Demo",
     durationLabel: "0:15",
     videoUrl: "/videos/video4.mp4",
   },
@@ -90,7 +90,7 @@ export const videos: Video[] = [
 export const glissitVideos: Video[] = [
   {
     id: "g1",
-    title: "Glissit — feature demo",
+    title: "Glissit",
     tag: "SaaS",
     durationLabel: "0:30",
     videoUrl: "/videos/video-glissit-1.mp4",
@@ -98,8 +98,8 @@ export const glissitVideos: Video[] = [
   },
   {
     id: "g2",
-    title: "Glissit — talking head",
-    tag: "Talking head",
+    title: "Glissit",
+    tag: "SaaS",
     durationLabel: "0:25",
     videoUrl: "/videos/video-glissit-2.mp4",
     result: "350 likes · 11K views",
@@ -118,22 +118,8 @@ export const testimonials: Testimonial[] = [
     id: "t1",
     quote:
       "[Add a client testimonial about working with you and the results they saw.]",
-    name: "[Client Name]",
-    role: "[Company]",
-  },
-  {
-    id: "t2",
-    quote:
-      "[Add another testimonial highlighting your reliability, creativity, or turnaround time.]",
-    name: "[Client Name]",
-    role: "[Company]",
-  },
-  {
-    id: "t3",
-    quote:
-      "[Add a third testimonial focused on the performance of the content.]",
-    name: "[Client Name]",
-    role: "[Company]",
+    name: "Brogan McPartland",
+    role: "Glissit",
   },
 ];
 

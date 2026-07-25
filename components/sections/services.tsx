@@ -56,31 +56,6 @@ export function Services() {
           <p className="mt-4 text-xs text-foreground/50">{services.addOnsNote}</p>
         </div>
       </div>
-
-      <div className="mt-10">
-        <h3 className="font-heading text-lg font-semibold text-foreground">
-          Package Bundles
-        </h3>
-        <div className="mt-4 grid gap-6 sm:grid-cols-2">
-          {packages.map((pkg) => (
-            <div
-              key={pkg.id}
-              className="flex flex-col gap-4 rounded-none bg-foreground p-6 text-background"
-            >
-              <span className="text-sm font-semibold uppercase tracking-wider text-primary">
-                {pkg.name}
-              </span>
-              <div className="grid grid-cols-2 gap-4 text-sm">
-                <Stat label="concepts" value={pkg.concepts} />
-                <Stat label="hooks" value={pkg.hooks} />
-                <Stat label="CTAs" value={pkg.ctas} />
-                <Stat label="total deliverables" value={pkg.totalDeliverables} />
-              </div>
-            </div>
-          ))}
-        </div>
-        <p className="mt-4 text-sm font-medium text-foreground/70">{packagesNote}</p>
-      </div>
     </section>
   );
 }
