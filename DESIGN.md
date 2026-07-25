@@ -103,7 +103,7 @@ Warm and cream-forward at rest, with marigold doing almost all of the color work
 - **Sky Cobalt** (`#2563eb`): reserved for exactly one full-bleed surface — the IG analytics band. It is the system's "proof" color: when cobalt fills a whole section, that section is making a credibility claim (stats, growth numbers).
 
 ### Tertiary
-- **Meadow Green** (`#15803d`): eyebrow labels ("UGC CREATOR"), checkmarks in the services list, confirmed-result markers (the video grid's real-stat badge), and the decorative icon accent on light cards (testimonial quote mark, photography callout) where Marigold would fail contrast. Green marks "this is a category label, a confirmed capability, or a proof point," never a CTA.
+- **Meadow Green** (`#15803d`): eyebrow labels ("UGC CREATOR"), checkmarks in the services list, confirmed-result markers (the video grid's real-stat badge), and the decorative icon accent on light cards (testimonial quote mark) where Marigold would fail contrast. Green marks "this is a category label, a confirmed capability, or a proof point," never a CTA.
 
 ### Neutral
 - **Sun-Warmed Cream** (`#fffcf3`): the page background. Warmer than white, cooler than tan.
@@ -132,7 +132,7 @@ Warm and cream-forward at rest, with marigold doing almost all of the color work
 
 ### Hierarchy
 - **Display** (700, `clamp(2.25rem, 5vw, 3.75rem)`, line-height 1.1): the hero H1 ("Meet [Name]") only.
-- **Headline** (600, `clamp(1.875rem, 3vw, 2.25rem)`, line-height 1.2): section titles (Paid Ad Usage, Client Testimonials, Services and Packages).
+- **Headline** (600, `clamp(1.875rem, 3vw, 2.25rem)`, line-height 1.2): section titles (Organic Examples, Glissit Campaign, Client Testimonials, Services and Packages).
 - **Body** (400, 1rem, line-height 1.6): paragraph copy, bullet lists, card text.
 - **Label** (600, 0.875rem, letter-spacing 0.06em, uppercase): eyebrow tags ("UGC CREATOR", "TRUSTED BY 40+ BRANDS", section eyebrows) — always set in Meadow Green or Toasted Taupe, never body text color.
 
@@ -141,7 +141,7 @@ Warm and cream-forward at rest, with marigold doing almost all of the color work
 
 ## Layout
 
-Single-column page, sections stacked full-bleed with content constrained to a `max-w-6xl` centered container (`px-6` mobile, `sm:px-8` up). Section vertical rhythm sits at `py-16`–`py-20`; the hero gets extra breathing room (`pt-12 sm:pt-20`, `pb-20`). The hero itself is the one asymmetric layout — a fixed-width photo column (`max-w-[380px]`) beside a flexible copy column on `lg:grid-cols-[minmax(0,380px)_1fr]`, collapsing to a single stacked column below `lg`. Every other section is symmetric and centered. The video grid is deliberately data-driven: `grid-cols-2` on mobile up to `lg:grid-cols-5`, sized for five items today but built to reflow without layout rework as entries are added or removed — never hardcode positions per video.
+Single-column page, sections stacked full-bleed with content constrained to a `max-w-6xl` centered container (`px-6` mobile, `sm:px-8` up). Section vertical rhythm sits at `py-16`–`py-20`; the hero gets extra breathing room (`pt-12 sm:pt-20`, `pb-20`). The hero itself is the one asymmetric layout — a fixed-width photo column (`max-w-[380px]`) beside a flexible copy column on `lg:grid-cols-[minmax(0,380px)_1fr]`, collapsing to a single stacked column below `lg`. Every other section is symmetric and centered. The video reel is deliberately split into two independently data-driven grids, stacked in one section with its own eyebrow+headline each: the Organic Examples grid (`grid-cols-1` on mobile up to `sm:grid-cols-2`, deliberately large tiles spanning half the container width each, currently 4 unposted concept videos) and, below it, the Glissit Campaign grid (a narrower `max-w-xl grid-cols-2`, currently the 2 real posted videos with confirmed results). Both reflow without layout rework as entries are added or removed — never hardcode positions per video, and never move a video across the two grids without confirming its real/posted status changed.
 
 ## Elevation & Depth
 
@@ -190,7 +190,7 @@ Sticky header (`sticky top-0`), Sun-Warmed Cream at 90% opacity with `backdrop-b
 - **Do** ration Sky Cobalt to one full-bleed surface at a time — see The One Surface Rule.
 - **Do** keep every corner at `0px` radius, with no exceptions for size or role — see The Sharp Corner Rule.
 - **Do** separate cards from the page with a `ring-1 ring-border` hairline, never a shadow.
-- **Do** keep new video-grid entries flowing through the existing responsive grid — never hand-position a video tile.
+- **Do** keep new video-grid entries flowing through the existing responsive grid — never hand-position a video tile. Add unposted concept videos to the Organic Examples grid and real, posted, result-bearing videos to the Glissit Campaign grid; never mix the two.
 - **Do** invert the social-icon fill to match its section (Espresso Bark on light, Cloud White on dark) — see The Two-Tone Icon Rule.
 
 ### Don't:

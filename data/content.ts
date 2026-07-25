@@ -4,23 +4,22 @@
 export const creator = {
   name: "Aiymmyrza Isaeva",
   role: "UGC Creator",
-  location: "New York, NY",
+  location: "New York City, NY",
   email: "aiymmyrzaisaeva@gmail.com",
   photoAlt: "Portrait of Aiymmyrza Isaeva",
-  // Drop the real headshot at public/images/image1.png — same filename, just replace it.
   photoUrl: "/images/image1.png",
   bullets: [
     "Bilingual creator — English & Russian",
     "Based in New York City",
-    "Built a 30K-follower personal-brand audience from scratch",
-    "Helped a coaching client gain +5K followers in 5 weeks",
+    "Built a 30K-follower personal-brand audience",
+    "Helping others gain +5K followers in 5 weeks",
   ],
   pitch:
     "You're not paying for videos alone — you're paying for a creative partner who has built audiences from zero and knows what makes people stop scrolling.",
   socials: [
-    { label: "TikTok", href: "#", icon: "tiktok" },
     { label: "Instagram", href: "https://www.instagram.com/aiymmyrza_isaeva/", icon: "instagram" },
-    { label: "X", href: "#", icon: "x" },
+    { label: "TikTok", href: "https://www.tiktok.com/@aiymmyrza.isaeva", icon: "tiktok" },
+    { label: "Threads", href: "https://www.threads.com/@aiymmyrzaisaeva", icon: "threads" },
   ],
 } as const;
 
@@ -28,16 +27,16 @@ export const creator = {
 // result, not a generic engagement stat.
 export const proofHighlight = {
   label: "Glissit campaign",
-  detail: "2K likes · 40K views on one branded video",
+  detail: "2K likes · 44K views on one branded video",
 };
 
 export const analytics = {
   eyebrow: "Campaign Spotlight",
   brand: "Glissit",
   headline: "One branded video, real results",
-  note: "Bilingual (English + Russian) UGC ad for Glissit, a language-learning SaaS.",
+  note: "UGC ad for Glissit, a language-learning SaaS, posted on the creator's Russian-language account.",
   stats: [
-    { label: "Views", value: "40K" },
+    { label: "Views", value: "44K" },
     { label: "Likes", value: "2K" },
   ],
 };
@@ -53,8 +52,8 @@ export type Video = {
   result?: string;
 };
 
-// Add or remove entries here — the grid reflows automatically. Drop each
-// video file at public/videos/videoN.mp4 (same filename referenced below).
+// Example / concept reel — not posted, no real stats. Add or remove entries
+// here; the grid reflows automatically. Drop each file at public/videos/videoN.mp4.
 export const videos: Video[] = [
   {
     id: "v1",
@@ -62,7 +61,6 @@ export const videos: Video[] = [
     tag: "Product demo",
     durationLabel: "0:30",
     videoUrl: "/videos/video1.mp4",
-    result: "2K likes · 40K views",
   },
   {
     id: "v2",
@@ -70,7 +68,6 @@ export const videos: Video[] = [
     tag: "Product demo",
     durationLabel: "0:22",
     videoUrl: "/videos/video2.mp4",
-    result: "[add stats]",
   },
   {
     id: "v3",
@@ -86,19 +83,26 @@ export const videos: Video[] = [
     durationLabel: "0:15",
     videoUrl: "/videos/video4.mp4",
   },
+];
+
+// The real, posted Glissit brand-deal videos (from the creator's Russian
+// account) — the only entries with confirmed, real results.
+export const glissitVideos: Video[] = [
   {
-    id: "v5",
-    title: "[Example: talking head]",
-    tag: "Talking head",
-    durationLabel: "0:25",
+    id: "g1",
+    title: "Glissit — feature demo",
+    tag: "SaaS",
+    durationLabel: "0:30",
     videoUrl: "/videos/video-glissit-1.mp4",
+    result: "2K likes · 44K views",
   },
   {
-    id: "v6",
-    title: "[Example: talking head]",
+    id: "g2",
+    title: "Glissit — talking head",
     tag: "Talking head",
     durationLabel: "0:25",
     videoUrl: "/videos/video-glissit-2.mp4",
+    result: "350 likes · 11K views",
   },
 ];
 
@@ -133,12 +137,13 @@ export const testimonials: Testimonial[] = [
   },
 ];
 
+export type ServiceItem = string | { text: string; subItems: string[] };
+
 export const services = {
   heading: "Services and Packages",
   note: "*contact for rates and influencer collaborations",
+  intro: "UGC video scripting, filming, and editing",
   core: [
-    "UGC video scripting, filming, and editing",
-    "Bilingual content creation (English + Russian)",
     "Concept and script",
     "UGC photos*",
     "Hook/CTA iterations*",
@@ -146,11 +151,12 @@ export const services = {
     "Testimonials and reviews",
     "Demonstrations and tutorials",
     "Raw footage*",
-    "Product-related tips and tricks",
-    "Script reads",
-  ],
+    'Product-related "tips and tricks"',
+    "Script-reads",
+  ] as ServiceItem[],
+  addOnsHeading: "Add-ons",
   addOns: [
-    "Usage rights (paid ads, full rights)",
+    { text: "Usage rights", subItems: ["paid ads", "full rights"] },
     "Raw footage",
     "Hook, CTA, and restructured variations",
     "Aspect ratio resizing",
@@ -158,7 +164,7 @@ export const services = {
     "Exclusivity",
     "Refilms",
     "UGC + product photography",
-  ],
+  ] as ServiceItem[],
   addOnsNote: "*requires additional fees",
 };
 
@@ -191,11 +197,6 @@ export const packages: Package[] = [
 ];
 
 export const packagesNote = "30 days paid ad usage rights included";
-
-export const photography = {
-  heading: "Photography",
-  detail: "Lifestyle + product photography",
-};
 
 export const footer = {
   heading: "Let's kick off a great partnership!",

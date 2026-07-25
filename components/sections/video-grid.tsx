@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { CheckCircleIcon, PlayIcon } from "@phosphor-icons/react/dist/ssr";
 import { SectionHeading } from "@/components/section-heading";
-import { videos, type Video } from "@/data/content";
+import { videos, glissitVideos, type Video } from "@/data/content";
 
 function VideoCard({ video }: { video: Video }) {
   const [videoFailed, setVideoFailed] = useState(false);
@@ -48,9 +48,16 @@ function VideoCard({ video }: { video: Video }) {
 export function VideoGrid() {
   return (
     <section id="work" className="mx-auto w-full max-w-6xl px-6 py-16 sm:px-8">
-      <SectionHeading eyebrow="Portfolio" title="Paid Ad Usage" className="mb-10" />
-      <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 sm:gap-6 lg:grid-cols-5">
+      <SectionHeading eyebrow="Portfolio" title="Organic Examples" className="mb-10" />
+      <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 sm:gap-8">
         {videos.map((video) => (
+          <VideoCard key={video.id} video={video} />
+        ))}
+      </div>
+
+      <SectionHeading eyebrow="Brand Deal Results" title="Glissit Campaign" className="mb-10 mt-16" />
+      <div className="grid max-w-xl grid-cols-2 gap-4 sm:gap-6">
+        {glissitVideos.map((video) => (
           <VideoCard key={video.id} video={video} />
         ))}
       </div>
