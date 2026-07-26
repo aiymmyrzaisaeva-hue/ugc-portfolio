@@ -106,22 +106,22 @@ export const glissitVideos: Video[] = [
   },
 ];
 
-export type Testimonial = {
-  id: string;
-  quote: string;
-  name: string;
-  role: string;
-};
+// export type Testimonial = {
+//   id: string;
+//   quote: string;
+//   name: string;
+//   role: string;
+// };
 
-export const testimonials: Testimonial[] = [
-  {
-    id: "t1",
-    quote:
-      "[Add a client testimonial about working with you and the results they saw.]",
-    name: "Brogan McPartland",
-    role: "Glissit",
-  },
-];
+// export const testimonials: Testimonial[] = [
+//   {
+//     id: "t1",
+//     quote:
+//       "[Add a client testimonial about working with you and the results they saw.]",
+//     name: "Brogan McPartland",
+//     role: "Glissit",
+//   },
+// ];
 
 export type ServiceItem = string | { text: string; subItems: string[] };
 
