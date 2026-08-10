@@ -5,10 +5,9 @@ import Image from "next/image";
 import {
   EnvelopeSimpleIcon,
   MapPinIcon,
-  TrendUpIcon,
   UserCircleIcon,
 } from "@phosphor-icons/react/dist/ssr";
-import { creator, proofHighlight } from "@/data/content";
+import { creator } from "@/data/content";
 
 export function Hero() {
   const [photoFailed, setPhotoFailed] = useState(false);
@@ -86,18 +85,6 @@ export function Hero() {
               </li>
             ))}
           </ul>
-
-          <p className="max-w-xl text-xl leading-relaxed text-foreground">
-            {creator.pitch}
-          </p>
-
-          <div className="inline-flex w-fit items-center gap-2 rounded-none bg-foreground px-4 py-3 text-background">
-            <TrendUpIcon size={18} weight="bold" className="text-primary" aria-hidden />
-            <div className="flex flex-col">
-              <span className="text-sm font-semibold">{proofHighlight.label}</span>
-              <span className="text-xs text-background/70">{proofHighlight.detail}</span>
-            </div>
-          </div>
 
           <a
             href="#contact"

@@ -26,15 +26,10 @@ export const creator = {
   ],
 } as const;
 
-// The one clean, honest proof chip shown in the hero — a single attributed
-// result, not a generic engagement stat.
-export const proofHighlight = {
-  label: "Glissit campaign",
-  detail: "2K likes · 44K views on one branded video",
-};
-
-export const analytics = {
-  eyebrow: "Campaign Spotlight",
+// Merged case study: the campaign stats + the actual videos that earned
+// them, presented together as one story instead of split across sections.
+export const caseStudy = {
+  eyebrow: "Case Study",
   brand: "Glissit",
   headline: "One branded video, real results",
   note: "UGC ad for Glissit, a language-learning SaaS, posted on the creator's Russian-language account.",
@@ -195,6 +190,7 @@ export const packages: Package[] = [
 export const packagesNote = "30 days paid ad usage rights included";
 
 export const footer = {
+  pitch: creator.pitch,
   heading: "Let's kick off a great partnership!",
   email: creator.email,
 };

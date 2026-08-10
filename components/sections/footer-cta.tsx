@@ -7,6 +7,9 @@ export function FooterCta() {
   return (
     <footer id="contact" className="bg-foreground text-background">
       <div className="mx-auto flex w-full max-w-6xl flex-col items-center gap-6 px-6 py-20 text-center sm:px-8">
+        <p className="max-w-xl text-lg leading-relaxed text-background/85">
+          {footer.pitch}
+        </p>
         <h2 className="font-heading text-3xl font-semibold sm:text-4xl">
           {footer.heading}
         </h2>
