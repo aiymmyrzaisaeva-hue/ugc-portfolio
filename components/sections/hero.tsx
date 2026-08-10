@@ -18,7 +18,16 @@ export function Hero() {
       <div className="grid gap-12 lg:grid-cols-[minmax(0,380px)_1fr] lg:gap-16">
         <div className="flex flex-col gap-4">
           <div className="relative aspect-[4/5] w-full overflow-hidden rounded-none bg-gradient-to-br from-primary via-secondary/70 to-accent/70">
-            {photoFailed ? (
+            {creator.introVideoUrl ? (
+              <video
+                src={creator.introVideoUrl}
+                poster={creator.introVideoPoster}
+                controls
+                playsInline
+                preload="metadata"
+                className="h-full w-full object-cover"
+              />
+            ) : photoFailed ? (
               <div className="flex h-full w-full items-center justify-center">
                 <UserCircleIcon
                   size={96}
@@ -38,7 +47,7 @@ export function Hero() {
                 onError={() => setPhotoFailed(true)}
               />
             )}
-            {photoFailed ? (
+            {!creator.introVideoUrl && photoFailed ? (
               <div className="absolute bottom-4 left-4 right-4 rounded-none bg-background/85 px-3 py-2 text-center text-xs font-medium text-foreground/70 backdrop-blur">
                 Add photo at public{creator.photoUrl}
               </div>

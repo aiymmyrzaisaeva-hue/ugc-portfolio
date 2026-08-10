@@ -8,6 +8,9 @@ export const creator = {
   email: "aiymmyrzaisaeva@gmail.com",
   photoAlt: "Portrait of Aiymmyrza Isaeva",
   photoUrl: "/images/image2.png",
+  /** Short self-intro video shown in the hero instead of the static photo. */
+  introVideoUrl: "/videos/intro.mp4",
+  introVideoPoster: "/images/intro-poster.jpg",
   bullets: [
     "Bilingual creator — English & Russian",
     "Based in New York City",
