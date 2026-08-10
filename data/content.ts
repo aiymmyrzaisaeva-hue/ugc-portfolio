@@ -86,6 +86,13 @@ export const videos: Video[] = [
     durationLabel: "0:15",
     videoUrl: "/videos/video4.mp4",
   },
+  {
+    id: "v5",
+    title: "AI Travel Planner",
+    tag: "Testimonial",
+    durationLabel: "0:37",
+    videoUrl: "/videos/video-ai-travel-planner.mp4",
+  },
 ];
 
 // The real, posted Glissit brand-deal videos (from the creator's Russian
