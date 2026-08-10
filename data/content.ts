@@ -122,7 +122,7 @@ export const testimonials: Testimonial[] = [
   {
     id: "t1",
     quote:
-      "[Add a client testimonial about working with you and the results they saw.]",
+      "Aiymmyrza is hands-down the best UGC creator we've worked with. She nailed our brand voice on the first take, and that one video pulled in 44K organic views — results we're still talking about.",
     name: "Brogan McPartland",
     role: "Glissit",
   },
